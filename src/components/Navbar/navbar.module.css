@@ -1,0 +1,50 @@
+.nav {
+  align-items: center;
+  background-color: #a4c3b2;
+  display: flex;
+  gap: 20px;
+  justify-content: space-evenly;
+}
+
+.navItem {
+  border-bottom: 2px solid transparent;
+  color: #f6fff8;
+  margin: 10px;
+  padding: 10px;
+  transition: 0.3s linear;
+}
+
+.navItem:hover {
+  border-bottom: 2px solid #f6fff8;
+}
+
+.hamburger {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    color: #6b9080;
+    display: block;
+    height: 40px;
+    justify-self: end;
+    margin-right: 15px;
+    position: absolute;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .nav.active {
+    background-color: #6b9080;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1;
+    position: absolute;
+    padding: 20px;
+    top: 30px;
+    right: 10px;
+  }
+}

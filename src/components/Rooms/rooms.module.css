@@ -1,0 +1,37 @@
+.rooms {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  gap: 10px;
+  padding: 20px;
+}
+
+.rooms>div {
+  max-width: 500px;
+}
+
+.rooms img {
+  max-height: 350px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.rooms p {
+  letter-spacing: 0.5px;
+  padding: 10px;
+}
+
+.rooms button {
+  background-color: #6b9080;
+  border: 1px solid #eaf4f4;
+  cursor: pointer;
+  color: #eaf4f4;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+@media (max-width: 768px) {
+  .rooms {
+    display: block;
+  }
+}

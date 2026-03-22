@@ -1,0 +1,10 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #6b9080;
+  color: #f6fff8;
+  letter-spacing: 1px;
+  margin: 0;
+}

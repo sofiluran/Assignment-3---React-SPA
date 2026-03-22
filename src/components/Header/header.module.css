@@ -1,0 +1,43 @@
+.header {
+  background-color: #6b9080;
+  background-position: center;
+  background-size: cover;
+  min-height: 500px;
+  padding: 200px;
+  text-align: center;
+}
+
+.headerTitle {
+  color: #f6fff8;
+  font-size: 4rem;
+  margin: 0;
+  text-transform: uppercase;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+}
+
+.subtitle {
+  background-color: #6b9080;
+  padding: 10px;
+  margin: 0;
+  padding: 40px;
+  text-align: center;
+}
+
+.home {
+  background-image: url(../../assets/images/hero.jpg);
+}
+
+.spa {
+  background-image: url(../../assets/images/sauna.jpg);
+}
+
+.rooms {
+  background-image: url(../../assets/images/standardroom.jpg);
+}
+
+@media (max-width: 768px) {
+  .header {
+    display: block;
+    padding: 150px 0 0 0;
+  }
+}

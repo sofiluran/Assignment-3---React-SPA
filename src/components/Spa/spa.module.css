@@ -1,0 +1,24 @@
+.spa {
+  margin: auto;
+  max-width: 80%;
+  padding: 40px;
+  text-align: center;
+}
+
+.spa img {
+  width: 100%;
+}
+
+.spa p {
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+
+  .spa {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+
+  }
+}
